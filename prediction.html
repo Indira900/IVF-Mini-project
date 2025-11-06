@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prediction - IVF Journey Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="container navbar">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heartbeat"></i> IVF Journey Tracker
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="patient_dashboard.html">Dashboard</a></li>
+                <li><a href="wellness.html">Wellness</a></li>
+                <li><a href="nutrition.html">Nutrition</a></li>
+                <li><a href="prediction.html">Prediction</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="update_profile.html">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="card fade-in">
+                <div class="card-header">
+                    <h1 class="card-title">AI IVF Success Prediction</h1>
+                    <p class="card-subtitle">Get personalized predictions and insights based on your unique health data and treatment history.</p>
+                </div>
+
+                <form id="prediction-form">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="age">Age</label>
+                                <input type="number" class="form-control" id="age" placeholder="Enter your age" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="cycles">Previous IVF Cycles</label>
+                                <input type="number" class="form-control" id="cycles" placeholder="Number of previous cycles" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="hormone">Hormone Levels (FSH)</label>
+                                <input type="number" class="form-control" id="hormone" step="0.1" placeholder="FSH level in IU/L" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label for="bmi">BMI</label>
+                                <input type="number" class="form-control" id="bmi" step="0.1" placeholder="Body Mass Index" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-chart-line me-2"></i>Predict Outcome
+                        </button>
+                    </div>
+                </form>
+
+                <div id="prediction-result" class="prediction-result">
+                    <h3 class="text-center mb-3">Prediction Results</h3>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="card bg-light">
+                                <div class="card-body text-center">
+                                    <h4 class="text-success">Success Probability</h4>
+                                    <h2 id="success-rate" class="text-primary">75%</h2>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card bg-light">
+                                <div class="card-body text-center">
+                                    <h4 class="text-info">Recommendations</h4>
+                                    <p id="recommendations">Based on your data, consider lifestyle optimizations and follow-up consultations.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="patient_dashboard.html" class="btn btn-primary">
+                        <i class="fas fa-arrow-left me-2"></i>Back to Dashboard
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 IVF Journey Tracker. All rights reserved. | Powered by AI Healthcare</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
